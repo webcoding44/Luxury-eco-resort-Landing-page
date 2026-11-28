@@ -1,78 +1,110 @@
-# React + TypeScript + Vite
+<div align="center">
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# 🌿 ELARA ECO RESORT
 
-Currently, two official plugins are available:
+![Elara Eco Resort Preview](./ElaraEco.png)
+### A Boutique Retreat in Nature
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+A luxury eco-resort website where **comfort, nature and conscious living** meet,
+with smooth, cinematic animations.
 
-## React Compiler
+![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=white&style=for-the-badge)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3-06B6D4?logo=tailwindcss&logoColor=white&style=for-the-badge)
+![GSAP](https://img.shields.io/badge/GSAP-Animations-88CE02?logo=greensock&logoColor=white&style=for-the-badge)
+![Vite](https://img.shields.io/badge/Vite-Build-646CFF?logo=vite&logoColor=white&style=for-the-badge)
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
 
-Note: This will impact Vite dev & build performances.
-You can also try [the experimental native React Compiler support in plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md#rust-react-compiler) by using `compiler: true` in the plugin options instead of using the Babel plugin.
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+</div>
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+---
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## 📖 About the Project
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+**Elara Eco Resort** is a modern, fully responsive landing page for a fictional
+luxury eco-resort surrounded by mountains, forests and pure air.
 
+The design is built around a calm, premium look: deep forest greens, warm cream
+tones and golden accents. Organic wave-shaped section dividers and arch-shaped
+images give it a natural feel. Every section is animated with **GSAP** for a
+fluid scrolling experience.
+
+---
+
+## ✨ Features
+
+- 🎬 **Smooth, cinematic animations** powered by GSAP & ScrollTrigger
+- 🌊 **Organic wave dividers** between sections
+- 🏛️ **Arch-shaped image masks** for a boutique feel
+- 📱 **Fully responsive** on mobile, tablet and desktop
+- 🎨 **Custom design system** with a consistent palette and typography
+- 🧭 **Sticky navigation** with a "Book Your Stay" CTA
+- 🛏️ **Rooms & Suites showcase** with a slider
+- 🍽️ **Farm-to-Table dining section**
+- 🧘 **Experience cards** with hover effects
+- 💌 **Newsletter subscription** section
+- ⚡ **Fast** development and build with Vit
+
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| [React](https://react.dev/) | Component-based UI |
+| [Tailwind CSS](https://tailwindcss.com/) | Utility-first styling |
+| [GSAP](https://gsap.com/) | Animations & ScrollTrigger |
+| [Vite](https://vitejs.dev/) | Build tool and dev server |
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js `>= 18`
+- npm, yarn or pnpm
+
+### Installation
+
+```bash
+# 1. Clone the repository
+git clone https://github.com/your-username/elara-eco-resort.git
+
+# 2. Go to the project folder
+cd elara-eco-resort
+
+# 3. Install dependencies
+npm install
+
+# 4. Start the dev server
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+Open **http://localhost:5173** in your browser.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+### Build for production
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```bash
+npm run build
+npm run preview
 ```
+
+---
+
+## 🎞️ Animations
+
+Animations are built with **GSAP** and **ScrollTrigger**:
+
+- Hero text reveal and staggered entrance
+- Scroll-triggered fade and slide-in for each section
+- Parallax effects on background images
+- Smooth hover transitions on cards and buttons
+- Animated navbar on scroll
+
+<div align="center">
+
+⭐ If you like this project, give it a star!
+
+*Designed & developed with 💚 using React, Tailwind CSS & GSAP*
+
+</div>
